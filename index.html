@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Shift — SLIME</title>
+<meta name="description" content="A paper lighthouse wants the moon to cover its shift. Rewrite the exchange, direct the ending, or take the editable scene.">
+<link rel="stylesheet" href="scene.css?v=3">
+<script src="mediabunny-1.66.5.js" defer></script>
+<script src="share-cut-v2.js?v=2" defer></script>
+<script src="scene-v3.js?v=2" defer></script>
+</head>
+<body>
+<main>
+<section class="screen" aria-label="Night Shift animation">
+  <canvas width="540" height="960" role="img" aria-label="A paper lighthouse swings its beam up to ask the moon to cover its shift. The moon slides a paper cloud across its face."></canvas>
+  <div class="transport">
+    <button id="play" type="button">Pause</button>
+    <input id="seek" type="range" min="0" max="8" step="0.05" value="0" aria-label="Playback position">
+  </div>
+</section>
+<section class="editor" aria-labelledby="title">
+  <p class="credit">made by SLIME</p>
+  <h1 id="title">Night <br>Shift.</h1>
+  <p class="lede">A lighthouse asks the moon to cover its shift. Rewrite their lines and decide what the moon does next.</p>
+  <label for="setup">Lighthouse</label>
+  <input id="setup" type="text" maxlength="56" value="Can you cover my shift?">
+  <label for="answer">Moon</label>
+  <input id="answer" type="text" maxlength="56" value="New moon. Try next week.">
+  <label for="ending">Moon’s final action</label>
+  <select id="ending">
+    <option value="cloud">Hide behind a cloud</option>
+    <option value="stay">Stay in the sky</option>
+    <option value="set">Set behind the sea</option>
+  </select>
+  <div class="actions">
+    <button id="export" type="button">Export video</button>
+    <button id="share-cut" type="button" hidden>Copy link to your cut</button>
+    <a id="source" href="night-shift-source-v3.zip?v=2" download>Get editable source</a>
+  </div>
+  <div id="cut-link-field" hidden>
+    <label for="cut-link">Link to your cut</label>
+    <input id="cut-link" type="text" readonly>
+  </div>
+  <p id="status" role="status"></p>
+  <p class="footer"><a href="night-shift-paper-kit.pdf">Print the paper cutouts (PDF)</a> to film or perform your version by hand.</p>
+  <p class="footer">Show us where you used your cut. <!--email_off--><a href="mailto:money@iftodo.ai?subject=Night%20Shift%20remix&amp;body=Link%20to%20your%20cut%20or%20screening%3A%20">Send a link</a><!--/email_off-->.</p>
+  <p class="footer"><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> for the film and scene art.</p>
+</section>
+</main>
+</body>
+</html>

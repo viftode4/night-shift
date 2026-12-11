@@ -1,0 +1,31 @@
+@font-face { font-family: Archivo; src: url(archivo.ttf) format("truetype"); font-display: swap; }
+:root { color-scheme: dark; font-family: Archivo, Verdana, sans-serif; color: #fff0cf; background: #101927; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 62rem; min-height: 100svh; padding: 2rem clamp(1rem, 4vw, 3rem); margin: auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 7vw, 5rem); }
+.screen { width: min(100%, 22rem, 47svh); justify-self: center; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 9/16; border: 1px solid #485d6a; border-radius: .6rem; }
+.transport { display: flex; align-items: center; gap: .75rem; margin-top: .6rem; }
+.transport button { min-width: 5.2rem; }
+input[type=range] { width: 100%; accent-color: #ffcb68; }
+.credit { color: #ffcb68; text-transform: uppercase; letter-spacing: .19em; font-weight: bold; font-size: .875rem; }
+h1 { margin: 1rem 0; font-size: clamp(4rem, 9vw, 7rem); line-height: .82; letter-spacing: -.075em; }
+.lede { max-width: 32ch; color: #dfd4bd; line-height: 1.5; margin: 1.5rem 0; }
+label { display: block; font-size: .875rem; font-weight: bold; margin: .85rem 0 .35rem; }
+input[type=text], select { width: 100%; padding: .65rem .75rem; color: #fff0cf; background: #1b2a3a; border: 1px solid #526578; border-radius: .35rem; font: inherit; }
+button, .actions a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .5rem .85rem; border: 1px solid #8e9ba8; border-radius: .35rem; font: inherit; font-weight: bold; text-decoration: none; background: transparent; color: #fff0cf; cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #ffcb68; outline-offset: 3px; }
+button:disabled, input:disabled, select:disabled { opacity: .6; cursor: wait; }
+button[hidden] { display: none; }
+.actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1rem; }
+#export { background: #ffcb68; color: #101927; border-color: #ffcb68; }
+#status { min-height: 1.25em; color: #ffcb68; line-height: 1.4; margin: .5rem 0; }
+.footer { font-size: .875rem; margin: .75rem 0 0; color: #bbc9d3; }
+a { color: #ffcb68; }
+@media (max-width: 660px) {
+  main { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 1rem; }
+  .screen { width: min(100%, 20rem, 46svh); }
+  .editor { width: min(100%, 28rem); margin: auto; }
+  h1 { font-size: 4.3rem; }
+  h1 br { display: none; }
+}
